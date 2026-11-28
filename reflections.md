@@ -22,7 +22,7 @@ These are notes for personal use, to reflect on what I learned with this project
   - Maven/ IDEA
     - Dependencies are found and managed in the pom.xml file, or Project Object Model
     - Projects have unique coordinates which consist of groupId, artifactId, and version
-      - groupId: identifiers the developer or team behind the project (often in reverse domain order)
+      - groupId: identifies the developer or team behind the project (often in reverse domain order)
       - artifactId: the project name itself
       - version: project version
 - Question 4: What do you want to learn with your next project?
